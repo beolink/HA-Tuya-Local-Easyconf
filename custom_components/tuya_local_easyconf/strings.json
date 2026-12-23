@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Log in with Smart Life",
+        "description": "Enter the user code from the Smart Life app (Me, the cog, Account and Security, User Code). The account is only used to fetch the devices' local keys and data points. After that everything is controlled directly on the local network.",
+        "data": {
+          "user_code": "User code"
+        }
+      },
+      "scan": {
+        "title": "Scan the QR code",
+        "description": "Scan the code with the Smart Life app (the plus sign, Scan) and approve the login. Then select Submit. The integration then searches the network for a few seconds."
+      },
+      "devices": {
+        "title": "Choose devices",
+        "description": "The account has {total} devices, {heard} of them heard on the network right now. Tick the ones to add. A device left unticked is skipped and remembered, and can be added later under Configure. A ticked device that is not heard is connected as soon as it shows up.\n\nOn the network but not in the account: {foreign}",
+        "data": {
+          "devices": "Devices"
+        }
+      }
+    },
+    "error": {
+      "login_error": "Login failed: {msg} ({code})"
+    },
+    "abort": {
+      "already_configured": "This Smart Life account is already added.",
+      "cloud_error": "Could not read the Smart Life account: {error}"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Search for devices",
+        "description": "Searches the local network for Tuya devices and updates addresses. With the box ticked, new devices and keys are also fetched from the Smart Life account, for example after a device was paired again.",
+        "data": {
+          "fetch_cloud": "Fetch devices and keys from the Smart Life account"
+        }
+      },
+      "user": {
+        "title": "Log in again",
+        "description": "Enter the user code from the Smart Life app (Me, the cog, Account and Security, User Code). The account is only used to fetch the devices' local keys and data points. After that everything is controlled directly on the local network.",
+        "data": {
+          "user_code": "User code"
+        }
+      },
+      "scan": {
+        "title": "Scan the QR code",
+        "description": "Scan the code with the Smart Life app (the plus sign, Scan) and approve the login. Then select Submit. The integration then searches the network for a few seconds."
+      },
+      "devices": {
+        "title": "Choose devices",
+        "description": "The account has {total} devices ({new} new), {heard} heard on the network right now. Ticked devices are in Home Assistant. Untick a device to skip it: it is remembered and not offered as new again.\n\nOn the network but not in the account: {foreign}",
+        "data": {
+          "devices": "Devices"
+        }
+      }
+    },
+    "error": {
+      "login_error": "Login failed: {msg} ({code})"
+    },
+    "abort": {
+      "cloud_error": "Could not read the Smart Life account: {error}",
+      "wrong_account": "That is a different Smart Life account from the one added."
+    }
+  }
+}

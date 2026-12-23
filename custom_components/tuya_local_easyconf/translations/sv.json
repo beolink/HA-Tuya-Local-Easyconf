@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Logga in med Smart Life",
+        "description": "Ange användarkoden från Smart Life-appen (Jag, kugghjulet, Konto och säkerhet, Användarkod). Kontot används bara för att hämta enheternas lokala nycklar och vilka datapunkter de har. Sedan styrs allt direkt på det lokala nätet.",
+        "data": {
+          "user_code": "Användarkod"
+        }
+      },
+      "scan": {
+        "title": "Skanna QR-koden",
+        "description": "Skanna koden med Smart Life-appen (plustecknet, Skanna) och godkänn inloggningen. Tryck sedan Skicka. Därefter söker integrationen på nätet i några sekunder."
+      },
+      "devices": {
+        "title": "Välj enheter",
+        "description": "Kontot har {total} enheter, och {heard} av dem hörs på nätet just nu. Kryssa i dem som ska läggas till. En enhet du lämnar tom hoppas över och kommer ihåg, och du kan lägga till den senare under Konfigurera. En ikryssad enhet som inte hörs ansluts så snart den dyker upp.\n\nPå nätet men inte i kontot: {foreign}",
+        "data": {
+          "devices": "Enheter"
+        }
+      }
+    },
+    "error": {
+      "login_error": "Inloggningen misslyckades: {msg} ({code})"
+    },
+    "abort": {
+      "already_configured": "Det här Smart Life-kontot är redan tillagt.",
+      "cloud_error": "Kunde inte läsa Smart Life-kontot: {error}"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sök efter enheter",
+        "description": "Söker på det lokala nätet efter Tuya-enheter och uppdaterar adresser. Med rutan ikryssad hämtas också nya enheter och nycklar från Smart Life-kontot, till exempel efter att en enhet parats om.",
+        "data": {
+          "fetch_cloud": "Hämta enheter och nycklar från Smart Life-kontot"
+        }
+      },
+      "user": {
+        "title": "Logga in igen",
+        "description": "Ange användarkoden från Smart Life-appen (Jag, kugghjulet, Konto och säkerhet, Användarkod). Kontot används bara för att hämta enheternas lokala nycklar och vilka datapunkter de har. Sedan styrs allt direkt på det lokala nätet.",
+        "data": {
+          "user_code": "Användarkod"
+        }
+      },
+      "scan": {
+        "title": "Skanna QR-koden",
+        "description": "Skanna koden med Smart Life-appen (plustecknet, Skanna) och godkänn inloggningen. Tryck sedan Skicka. Därefter söker integrationen på nätet i några sekunder."
+      },
+      "devices": {
+        "title": "Välj enheter",
+        "description": "Kontot har {total} enheter ({new} nya), och {heard} hörs på nätet just nu. Ikryssade enheter finns i Home Assistant. Ta bort krysset för att hoppa över en enhet: den kommer ihåg och erbjuds inte som ny igen.\n\nPå nätet men inte i kontot: {foreign}",
+        "data": {
+          "devices": "Enheter"
+        }
+      }
+    },
+    "error": {
+      "login_error": "Inloggningen misslyckades: {msg} ({code})"
+    },
+    "abort": {
+      "cloud_error": "Kunde inte läsa Smart Life-kontot: {error}",
+      "wrong_account": "Det är ett annat Smart Life-konto än det som lades till."
+    }
+  }
+}
