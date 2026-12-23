@@ -1,6 +1,6 @@
 # Changelog
 
-## [26.12.1] - unreleased
+## [26.12.1] - 2026-12-23
 
 The first release: Tuya and Smart Life devices in Home Assistant, controlled
 on the local network.
